@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.env
+.venv/
+venv/
+.envrc
+
+# IDE
+.vscode/
+.idea/
+
+# Artifacts & data
+artifacts/
+mlruns/
+*.log
+
+# Byte-compiled / temporary
+*.swp
+.DS_Store
+
+# Coverage / test
+.coverage
+.pytest_cache/
+
+# Build
+build/
+dist/

@@ -1,0 +1,22 @@
+experiment:
+  name: ember-forge-demo
+  seed: 42
+  test_size: 0.2
+
+model:
+  input_dim: 20
+  hidden_dims: [64, 32]
+  output_dim: 2
+
+training:
+  epochs: 5
+  batch_size: 64
+  lr: 0.001
+
+registry:
+  base_dir: artifacts
+  promote_on_train: true
+
+serving:
+  host: 0.0.0.0
+  port: 8000
